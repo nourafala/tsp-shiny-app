@@ -1,0 +1,2 @@
+dataset,algorithm,distance_km,execution_time_s,valid
+UK_Cities,Tabu Search,3322.6319409483326,8.570180300011998,True

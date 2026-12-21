@@ -1,0 +1,2 @@
+dataset,algorithm,distance_km,execution_time_s,valid
+Trajet personnalise,Simulated Annealing,1954.5671476724244,6.370001938194036e-05,True

@@ -1,0 +1,2 @@
+dataset,algorithm,distance_km,execution_time_s,valid
+World_Cities,Tabu Search,107192.97122493088,9.65866630000528,True

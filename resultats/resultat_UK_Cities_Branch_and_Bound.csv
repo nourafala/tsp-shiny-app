@@ -1,0 +1,2 @@
+dataset,algorithm,distance_km,execution_time_s,valid,number_cities
+UK_Cities,Branch and Bound,1354.8444003878296,0.051987400045618415,True,10

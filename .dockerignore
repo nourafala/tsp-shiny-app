@@ -1,0 +1,16 @@
+.git
+.gitignore
+.vscode/
+.RData
+.Rhistory
+.Rproj.user/
+__pycache__/
+*.py[cod]
+*.tmp
+*.temp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+venv/
+.venv/

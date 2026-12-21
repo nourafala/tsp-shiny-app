@@ -1,0 +1,4 @@
+algorithm,distance,execution_time,valid,number_cities,status
+Nearest Neighbor,3240.7003384862073,0.003575399983674288,True,49,Terminé (49 villes)
+Simulated Annealing,2850.826057387855,0.4516577000031248,True,49,Terminé (49 villes)
+Branch and Bound,1354.8444003878296,0.04373229993507266,True,10,Terminé (10 villes)

@@ -1,0 +1,2 @@
+dataset,algorithm,distance_km,execution_time_s,valid
+Trajet personnalisé,Cheapest Insertion,966.1519598264748,9.659997886046767e-05,True

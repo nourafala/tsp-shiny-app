@@ -1,0 +1,2 @@
+dataset,algorithm,distance_km,execution_time_s,valid
+UK_Cities,Genetic Algorithm,4225.87648325053,0.33663909998722374,True

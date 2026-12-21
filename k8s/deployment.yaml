@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: tsp-shiny-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: tsp-shiny-app
+  template:
+    metadata:
+      labels:
+        app: tsp-shiny-app
+    spec:
+      containers:
+        - name: tsp-shiny-app
+          image: tsp-shiny-app:v1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 3838

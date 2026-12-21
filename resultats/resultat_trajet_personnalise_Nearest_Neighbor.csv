@@ -1,0 +1,2 @@
+dataset,algorithm,distance_km,execution_time_s,valid
+Trajet personnalisé,Nearest Neighbor,1232.9387663035134,9.87000239547342e-05,True

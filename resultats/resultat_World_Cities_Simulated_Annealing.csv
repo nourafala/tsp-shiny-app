@@ -1,0 +1,2 @@
+dataset,algorithm,distance_km,execution_time_s,valid,number_cities
+World_Cities,Simulated Annealing,1439913.845362512,2.602641799952835,True,41000

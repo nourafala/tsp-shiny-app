@@ -1,0 +1,14 @@
+.RData
+.Rhistory
+.Rproj.user/
+.vscode/
+__pycache__/
+*.py[cod]
+*.tmp
+*.temp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+venv/
+.venv/

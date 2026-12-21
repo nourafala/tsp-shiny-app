@@ -1,0 +1,2 @@
+dataset,algorithm,distance_km,execution_time_s,valid
+World_Cities,Cheapest Insertion,73622.60979240667,0.009325899998657405,True

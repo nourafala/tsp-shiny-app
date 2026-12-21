@@ -1,0 +1,2 @@
+dataset,algorithm,distance_km,execution_time_s,valid,number_cities
+World_Cities,Branch and Bound,45950.28275598179,0.09299659996759146,True,10

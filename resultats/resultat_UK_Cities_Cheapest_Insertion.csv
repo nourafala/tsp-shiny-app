@@ -1,0 +1,2 @@
+dataset,algorithm,distance_km,execution_time_s,valid
+UK_Cities,Cheapest Insertion,3003.7661164963465,0.009920099982991815,True

@@ -1,0 +1,2 @@
+dataset,algorithm,distance_km,execution_time_s,valid
+World_Cities,Genetic Algorithm,106699.87713327176,0.3097140999743715,True
