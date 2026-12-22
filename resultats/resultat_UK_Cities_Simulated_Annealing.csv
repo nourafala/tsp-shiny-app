@@ -1,2 +1,2 @@
 dataset,algorithm,distance_km,execution_time_s,valid,number_cities
-UK_Cities,Simulated Annealing,2866.6841804963783,0.4939519000472501,True,49
+UK_Cities,Simulated Annealing,2849.481832588557,0.6589082999998936,True,49

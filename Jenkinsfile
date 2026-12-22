@@ -3,7 +3,6 @@ pipeline {
 
     environment {
         IMAGE_NAME = 'tsp-shiny-app:v1'
-        DEPLOYMENT_NAME = 'tsp-shiny-app'
     }
 
     stages {
@@ -19,18 +18,10 @@ pipeline {
             }
         }
 
-        stage('Deploy to Kubernetes') {
+        stage('Deploy') {
             steps {
                 sh 'kubectl apply -f k8s/'
-                sh 'kubectl rollout restart deployment/${DEPLOYMENT_NAME}'
-                sh 'kubectl rollout status deployment/${DEPLOYMENT_NAME} --timeout=180s'
             }
-        }
-    }
-
-    post {
-        always {
-            sh 'docker image inspect ${IMAGE_NAME} >/dev/null 2>&1 || true'
         }
     }
 }

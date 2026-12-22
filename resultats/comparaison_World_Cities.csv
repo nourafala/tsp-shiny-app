@@ -1,4 +1,4 @@
 algorithm,distance,execution_time,valid,number_cities,status
-Nearest Neighbor,1439913.845362512,2.5433985999552533,True,41000,Terminé (41000 villes)
-Simulated Annealing,1439913.845362512,2.602641799952835,True,41000,Terminé (41000 villes)
+Nearest Neighbor,1439913.845362512,3.2604160999999294,True,41000,Terminé (41000 villes)
+Simulated Annealing,1439913.845362512,2.7909660999998778,True,41000,Terminé (41000 villes)
 Branch and Bound,,,False,0,Non execute : Branch and Bound exact sur les ~41 000 villes du dataset World est computationnellement impraticable.

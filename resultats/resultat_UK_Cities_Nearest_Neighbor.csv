@@ -1,2 +1,2 @@
 dataset,algorithm,distance_km,execution_time_s,valid,number_cities
-UK_Cities,Nearest Neighbor,3240.7003384862073,0.003575399983674288,True,49
+UK_Cities,Nearest Neighbor,3240.7003384862073,0.0032169999999496213,True,49

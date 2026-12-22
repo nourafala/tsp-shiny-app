@@ -1,2 +1,2 @@
 dataset,algorithm,distance_km,execution_time_s,valid,number_cities
-Trajet personnalise,Nearest Neighbor,1954.5671476724244,0.0003880999283865094,True,2
+Trajet personnalise,Nearest Neighbor,2902.792017701353,0.004021799999918585,True,3

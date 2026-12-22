@@ -1,2 +1,2 @@
 dataset,algorithm,distance_km,execution_time_s,valid,number_cities
-World_Cities,Nearest Neighbor,1439913.845362512,2.5433985999552533,True,41000
+World_Cities,Nearest Neighbor,1439913.845362512,3.2604160999999294,True,41000
