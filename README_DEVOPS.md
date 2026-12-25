@@ -1,5 +1,9 @@
 # TSP Shiny - DevOps
 
+## Application en ligne
+
+https://tsp-shiny-app-production.up.railway.app
+
 ## Application locale
 
 Construire et lancer avec Docker :
@@ -11,23 +15,42 @@ docker run --rm --name tsp-shiny-test -p 3838:3838 tsp-shiny-app:v1
 
 Ouvrir ensuite : http://localhost:3838
 
-## Kubernetes
+## Image Docker Hub
 
 ```bash
-kubectl apply -f k8s/
-kubectl get pods
-kubectl get svc
-kubectl rollout status deployment/tsp-shiny-app --timeout=180s
+docker pull nourabaihammou/tsp-shiny-app:latest
 ```
 
-URL locale NodePort : http://localhost:30838
+## Tests automatisés
+
+```bash
+pip install -r requirements.txt
+pytest -v
+```
+
+GitHub Actions lance les tests à chaque push et pull request sur `main`.
 
 ## Jenkins
 
-1. Dans Jenkins, cliquer sur **New Item**, choisir **Pipeline**, puis renseigner un nom.
-2. Dans **Pipeline**, choisir **Pipeline script from SCM**.
-3. Sélectionner **Git**, renseigner `https://github.com/nourafala/tsp-shiny-app.git`, et choisir la branche `main`.
-4. Conserver `Jenkinsfile` comme fichier de script.
-5. Configurer Jenkins avec Docker CLI et `kubectl` accessibles, ainsi qu'un kubeconfig vers docker-desktop ou le cluster Kubernetes cible.
-6. Le pipeline exécute Checkout, build `tsp-shiny-app:v1`, puis `kubectl apply -f k8s/` et le redémarrage du Deployment.
-Test automatique GitHub vers Jenkins.
+1. Créer un job de type **Pipeline**.
+2. Activer **Scrutation de l'outil de gestion de version** avec `H/2 * * * *`.
+3. Choisir **Pipeline script from SCM**, puis **Git**.
+4. URL : `https://github.com/nourafala/tsp-shiny-app.git`, branche `*/main`, script `Jenkinsfile`.
+5. Ajouter l'identifiant `dockerhub-creds` (compte Docker Hub et token d'accès).
+
+Étapes du pipeline : checkout, installation des dépendances, tests automatisés, build de l'image Docker, puis push vers Docker Hub.
+
+## Déploiement
+
+Railway construit l'application à partir du `Dockerfile` du dépôt GitHub (port 3838).
+
+## Kubernetes (déploiement manuel, optionnel)
+
+```bash
+docker build -t tsp-shiny-app:v1 .
+kubectl apply -f k8s/
+kubectl get pods
+kubectl get svc
+```
+
+URL locale NodePort : http://localhost:30838
