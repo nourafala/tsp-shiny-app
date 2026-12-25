@@ -32,7 +32,7 @@ pipeline {
         stage('Build Docker Image') {
             steps {
                 sh '''
-                    docker build -t nourabaihammmou/tsp-shiny-app:latest .
+                    docker build -t nourabaihammou/tsp-shiny-app:latest .
                 '''
             }
         }
@@ -48,7 +48,7 @@ pipeline {
                         set +x
                         echo "$DOCKER_PASS" | docker login \
                             -u "$DOCKER_USER" --password-stdin
-                        docker push nourabaihammmou/tsp-shiny-app:latest
+                        docker push nourabaihammou/tsp-shiny-app:latest
                         docker logout
                     '''
                 }
