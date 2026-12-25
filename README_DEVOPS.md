@@ -30,3 +30,4 @@ URL locale NodePort : http://localhost:30838
 4. Conserver `Jenkinsfile` comme fichier de script.
 5. Configurer Jenkins avec Docker CLI et `kubectl` accessibles, ainsi qu'un kubeconfig vers docker-desktop ou le cluster Kubernetes cible.
 6. Le pipeline exécute Checkout, build `tsp-shiny-app:v1`, puis `kubectl apply -f k8s/` et le redémarrage du Deployment.
+Test automatique GitHub vers Jenkins.
